@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "My Portfolio",
+    "section": "",
+    "text": "Welcome to my data analytics portfolio. Right now, this is an example for students to see how to use GitHub Pages in conjunction with RStudio to create a portfolio website."
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "My Portfolio",
+    "section": "Projects",
+    "text": "Projects\n\nModule 1 Lab 1: ggplot2"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]

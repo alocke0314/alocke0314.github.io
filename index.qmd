@@ -1,0 +1,9 @@
+---
+title: "My Portfolio"
+---
+
+Welcome to my data analytics portfolio. Right now, this is an example for students to see how to use GitHub Pages in conjunction with RStudio to create a portfolio website.
+
+## Projects
+
+* [Module 1 Lab 1: ggplot2](Projects/Mod1Lab1ggplot2.html)
